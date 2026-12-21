@@ -16,6 +16,10 @@ ddl.b64
 # 运行态 / 日志
 *.log
 
+# Python 编译产物
+__pycache__/
+*.pyc
+
 # 密钥与环境变量（严禁提交）
 .env
 .env.*

@@ -3,15 +3,26 @@
 """
 校区安全隐患排查 —— 小程序云端数据 → 钉钉 AI 表格 增量同步
 
+配置：
+    所有敏感项（publishableKey、钉钉 Base ID、5 张表 ID）一律从环境变量读取，
+    仓库里不留明文。首次使用请复制 .env.example 为 .env 并填写，脚本会自动加载。
+    .env 已被 .gitignore 排除，不会提交。
+
 用法：
-    python scripts/sync_to_aitable.py             # 正常同步
-    python scripts/sync_to_aitable.py --dry-run   # 只统计差异，不写钉钉
-    python scripts/sync_to_aitable.py --full      # 忽略本地状态，按云端全量重建（会重复建记录，慎用）
+    python scripts/sync_to_aitable.py                          # HTTP 模式，需 WB_ACCESS_TOKEN
+    python scripts/sync_to_aitable.py --dry-run                # 只统计差异，不写钉钉
+    python scripts/sync_to_aitable.py --full                   # 忽略本地状态，全量重建（会重复建记录，慎用）
+    python scripts/sync_to_aitable.py --dump-dir <目录>        # 离线模式，从本地 JSON 读数据
+
+两种数据来源：
+    HTTP 模式   直连 PostgREST。匿名读权限已关闭，必须提供 WB_ACCESS_TOKEN（登录态，约 1 小时过期）。
+    离线模式    从 --dump-dir 下的 <表名>.json 读取，不需要任何登录态。自动化任务用这种方式：
+                由 Agent 通过云数据库管理通道先行导出，再交给本脚本写钉钉。
 
 图片说明：
     隐患图片 / 维修前后图片 存在 WorkBuddy 云存储的私有桶里，取临时访问链接需要登录态。
-    设置环境变量 WB_ACCESS_TOKEN=<小程序登录后的 accessToken> 后，脚本会自动签名并把图片写入钉钉附件列；
-    不设置时只同步文字，图片记入「待补图片」计数。
+    设置 WB_ACCESS_TOKEN 后，脚本会自动签名并把图片写入钉钉附件列；
+    未设置时只同步文字，图片记入「待补图片」计数。
 """
 
 import argparse
@@ -22,26 +33,69 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
-# ---------- 基础配置 ----------
-ENDPOINT = "https://mp-api.app.workbuddy.host"
-PUBLISHABLE_KEY = "wbpk_uDhYxjnZVZn2hr86xNzvzo_WqsmStBH0tISMWbMICICMB3DK6Wd5CJb"
-BASE_ID = "MNDoBb60VLrO01GRC5O9XQDv8lemrZQ3"
-
+# ---------- 基础配置（敏感项一律走环境变量，仓库里不留明文） ----------
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def load_dotenv(path):
+    """极简 .env 解析：KEY=VALUE，忽略注释与空行，已存在的环境变量优先。"""
+    if not os.path.isfile(path):
+        return
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                key, value = line.split("=", 1)
+                key = key.strip()
+                value = value.strip().strip('"').strip("'")
+                if key and key not in os.environ:
+                    os.environ[key] = value
+    except OSError:
+        pass
+
+
+load_dotenv(os.path.join(ROOT, ".env"))
+
+
+def _env(name, default=""):
+    return (os.environ.get(name) or "").strip() or default
+
+
+ENDPOINT = _env("WB_ENDPOINT", "https://mp-api.app.workbuddy.host")
+PUBLISHABLE_KEY = _env("WB_PUBLISHABLE_KEY")
+BASE_ID = _env("DT_BASE_ID")
+
 STATE_PATH = os.path.join(ROOT, ".workbuddy", "sync", "state.json")
 LOG_PATH = os.path.join(ROOT, ".workbuddy", "sync", "sync.log")
 
 DT_TABLES = {
-    "campus": "V780VzB",
-    "hazard": "oQUi20O",
-    "idle": "dh6aJLl",
-    "repair": "I8soq9E",
-    "urge": "KvmVH2Q",
+    "campus": _env("DT_TABLE_CAMPUS"),
+    "hazard": _env("DT_TABLE_HAZARD"),
+    "idle": _env("DT_TABLE_IDLE"),
+    "repair": _env("DT_TABLE_REPAIR"),
+    "urge": _env("DT_TABLE_URGE"),
 }
+
+# 必填项：缺失时直接退出，避免拿着空 ID 去调钉钉
+REQUIRED_ENV = [
+    ("WB_PUBLISHABLE_KEY", "WorkBuddy 云服务 publishableKey"),
+    ("DT_BASE_ID", "钉钉 AI 表格 Base ID"),
+    ("DT_TABLE_CAMPUS", "钉钉「校区清单」表 ID"),
+    ("DT_TABLE_HAZARD", "钉钉「隐患排查明细」表 ID"),
+    ("DT_TABLE_IDLE", "钉钉「闲置物品」表 ID"),
+    ("DT_TABLE_REPAIR", "钉钉「已帮助维修」表 ID"),
+    ("DT_TABLE_URGE", "钉钉「催办记录」表 ID"),
+]
+
+# 设置后 cloud_scan 改从本地 JSON 目录读数据，不走 HTTP（无需登录态）
+DUMP_DIR = ""
 
 # 校区清单字段
 CAMPUS_F = {
@@ -185,12 +239,31 @@ def fmt_money(value):
         return None
 
 
-# ---------- 读云端数据 ----------
+# ---------- 读数据（本地 dump 优先，否则走 HTTP） ----------
+def load_dump(table):
+    path = os.path.join(DUMP_DIR, table + ".json")
+    if not os.path.isfile(path):
+        # 文件缺失绝不等于「空表」——否则一次导出失败就会把钉钉记录全删光
+        raise SystemExit(
+            "缺少 dump 文件：%s\n"
+            "离线模式下每张表都必须有对应 JSON 文件；确属空表请写 []。" % path
+        )
+    with open(path, "r", encoding="utf-8") as fh:
+        data = json.load(fh)
+    if isinstance(data, dict):
+        data = data.get("rows") or data.get("data") or []
+    return data if isinstance(data, list) else []
+
+
 def cloud_get(table, params):
     query = urllib.parse.urlencode(params, safe="*.,()")
     url = "%s/.cloud/database/rest/%s?%s" % (ENDPOINT, table, query)
     req = urllib.request.Request(url, method="GET")
     req.add_header("x-wb-webapp-access-key", PUBLISHABLE_KEY)
+    token = os.environ.get("WB_ACCESS_TOKEN", "").strip()
+    if token:
+        # 匿名读权限已关闭，HTTP 方式必须带登录态
+        req.add_header("Authorization", "Bearer " + token)
     req.add_header("Accept", "application/json")
     with urllib.request.urlopen(req, timeout=30) as resp:
         body = resp.read().decode("utf-8")
@@ -203,6 +276,8 @@ def cloud_get(table, params):
 
 
 def cloud_scan(table, order="created_at.asc"):
+    if DUMP_DIR:
+        return load_dump(table)
     rows, offset, page = [], 0, 500
     while True:
         batch = cloud_get(table, {"select": "*", "order": order, "limit": page, "offset": offset})
@@ -316,6 +391,22 @@ def dws(args, records=None):
         return {"raw": out}
 
 
+def dws_retry(args, attempts=3, delay=1.5):
+    """只用于只读查询：钉钉接口偶发失败时重试，避免整轮同步白跑。
+
+    写操作（create/update/delete）不要用它，重放没有意义。
+    """
+    last = None
+    for index in range(attempts):
+        try:
+            return dws(args)
+        except RuntimeError as err:
+            last = err
+            if index + 1 < attempts:
+                time.sleep(delay * (index + 1))
+    raise last
+
+
 def dt_create(table_key, records):
     if not records:
         return []
@@ -380,7 +471,7 @@ def dt_query_all(table_key, field_ids):
         ]
         if cursor:
             args += ["--cursor", cursor]
-        res = dws(args)
+        res = dws_retry(args)
         data = res.get("data", res)
         rows.extend(data.get("records") or [])
         cursor = data.get("nextCursor")
@@ -689,13 +780,32 @@ def sync_campus(dry_run):
 
 
 def main():
+    global DUMP_DIR
     parser = argparse.ArgumentParser(description="小程序数据同步到钉钉 AI 表格")
     parser.add_argument("--dry-run", action="store_true", help="只统计差异，不写钉钉")
     parser.add_argument("--full", action="store_true", help="忽略本地状态，全量重建记录")
+    parser.add_argument(
+        "--dump-dir",
+        default="",
+        help="从本地 JSON 目录读取表数据（离线模式，不需要登录态）",
+    )
     args = parser.parse_args()
 
-    if not os.environ.get("WB_ACCESS_TOKEN"):
-        log("[warn] 未设置 WB_ACCESS_TOKEN，隐患图片不会写入钉钉附件列")
+    DUMP_DIR = os.path.abspath(args.dump_dir) if args.dump_dir else ""
+
+    missing = ["%s（%s）" % (name, desc) for name, desc in REQUIRED_ENV if not _env(name)]
+    if missing:
+        log("[error] 缺少环境变量，请复制 .env.example 为 .env 并填写：")
+        for item in missing:
+            log("        - " + item)
+        return 2
+
+    if DUMP_DIR:
+        log("[mode] 离线模式，数据来源 %s" % DUMP_DIR)
+    elif not os.environ.get("WB_ACCESS_TOKEN"):
+        log("[error] 未设置 WB_ACCESS_TOKEN。匿名读权限已关闭，")
+        log("        请提供登录态 accessToken，或改用 --dump-dir 从本地 JSON 读取。")
+        return 2
 
     state = load_state()
     if args.full:
