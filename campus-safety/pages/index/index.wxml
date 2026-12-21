@@ -1,0 +1,68 @@
+<view class="page">
+  <view class="hero">
+    <view class="hero-top">
+      <view class="hero-left">
+        <view class="hero-title">校区安全隐患巡查</view>
+        <view class="hero-sub">2026 寒假 · {{stats.total}} 个校区</view>
+      </view>
+      <view class="me" bindtap="editName">
+        <view class="me-avatar">{{inspectorFirst}}</view>
+        <view class="me-name">{{inspector || '设置姓名'}}</view>
+      </view>
+    </view>
+
+    <view class="progress">
+      <view class="progress-track">
+        <view class="progress-fill" style="width:{{stats.pct}}%"></view>
+      </view>
+      <view class="progress-text">{{stats.done}} / {{stats.total}} 已巡查 · {{stats.pct}}%</view>
+    </view>
+  </view>
+
+  <view class="banner" wx:if="{{loginError}}">
+    <text>微信登录未完成：{{loginError}}。当前可浏览，提交前请重新进入小程序。</text>
+  </view>
+
+  <view class="toolbar">
+    <input
+      class="search"
+      placeholder="搜索校区名称 / 巡查负责组 / 负责人"
+      value="{{keyword}}"
+      bindinput="onKeyword"
+      confirm-type="search"
+    />
+    <picker mode="selector" range="{{statusOptions}}" value="{{statusIndex}}" bindchange="onStatus">
+      <view class="region">{{statusLabel}} ▾</view>
+    </picker>
+  </view>
+
+  <view class="loading" wx:if="{{status === 'loading'}}">正在加载校区数据…</view>
+
+  <view class="error" wx:elif="{{status === 'error'}}">
+    <view class="error-text">{{errorText}}</view>
+    <button class="btn-ghost" style="width:320rpx;margin:24rpx auto 0;" bindtap="load">重新加载</button>
+  </view>
+
+  <block wx:else>
+    <view class="list">
+      <view class="item" wx:for="{{list}}" wx:key="id" data-id="{{item.id}}" bindtap="openCampus">
+        <view class="item-main">
+          <view class="item-name">{{item.name}}</view>
+          <view class="item-meta">{{item.region}} · {{item.area}}</view>
+          <view class="item-meta">开校 {{item.fiscal_year}} · 负责人 {{item.leader}}</view>
+          <view class="item-tags">
+            <text class="tag tag-info">{{item.grp}}</text>
+            <text class="tag tag-danger" wx:if="{{item.hazardCount > 0}}">隐患 {{item.hazardCount}}</text>
+            <text class="tag tag-warn" wx:if="{{item.pendingCount > 0}}">待维修 {{item.pendingCount}}</text>
+          </view>
+        </view>
+        <view class="item-right">
+          <text class="tag {{item.done ? 'tag-ok' : 'tag-todo'}}">{{item.done ? '已巡查' : '未巡查'}}</text>
+          <view class="item-date" wx:if="{{item.inspect_date}}">{{item.inspect_date}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="empty" wx:if="{{!list.length}}">没有符合条件的校区</view>
+  </block>
+</view>

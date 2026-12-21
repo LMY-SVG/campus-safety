@@ -1,0 +1,91 @@
+<view class="page">
+  <view class="topcard">
+    <view class="top-name">{{campus.name}}</view>
+    <view class="top-meta">{{campus.region}} · {{campus.area}} · 负责人 {{campus.leader}}</view>
+    <view class="fields">
+      <view class="mini-field">
+        <view class="mini-label">排查人</view>
+        <input class="mini-input" placeholder="填写姓名" value="{{inspector}}" bindinput="onInspector" bindblur="onInspector" />
+      </view>
+      <view class="mini-field">
+        <view class="mini-label">排查日期</view>
+        <picker mode="date" value="{{today}}" bindchange="onDate">
+          <view class="mini-input">{{today}}</view>
+        </picker>
+      </view>
+    </view>
+    <view class="top-stat">
+      <text>已记录 {{filledCount}} 个检查点</text>
+      <text class="dot">·</text>
+      <text>隐患 {{hazardCount}} 条</text>
+    </view>
+  </view>
+
+  <view class="search-box">
+    <input
+      class="search-input"
+      placeholder="搜索检查要点，如：灭火器 / 插座 / 渗水"
+      value="{{keyword}}"
+      bindinput="onKeyword"
+      confirm-type="search"
+    />
+    <view class="search-clear" wx:if="{{keyword}}" bindtap="clearKeyword">×</view>
+  </view>
+
+  <!-- 搜索结果 -->
+  <block wx:if="{{searching}}">
+    <view class="cat-hint">找到 {{searchResults.length}} 个检查点</view>
+    <view class="ck-list ck-list-top">
+      <view class="ck-item" wx:for="{{searchResults}}" wx:key="key" data-key="{{item.key}}" bindtap="openPoint">
+        <view class="ck-no">{{item.no}}</view>
+        <view class="ck-body">
+          <view class="ck-text">{{item.text}}</view>
+          <view class="ck-cat">{{item.icon}} {{item.category}}</view>
+        </view>
+        <view class="ck-right">
+          <text class="ck-flag ck-flag-ok" wx:if="{{item.count > 0}}">{{item.count}} 条</text>
+          <text class="ck-flag" wx:else>未记录</text>
+        </view>
+      </view>
+    </view>
+    <view class="empty" wx:if="{{!searchResults.length}}">没有匹配的检查要点</view>
+  </block>
+
+  <!-- 第一步：选一个隐患类型 -->
+  <block wx:elif="{{!activeCat}}">
+    <view class="cat-hint">选择要排查的隐患类型，点进去逐项录入</view>
+    <view class="cat-card" wx:for="{{catCards}}" wx:key="key" data-key="{{item.key}}" bindtap="pickCategory">
+      <view class="cat-icon">{{item.icon}}</view>
+      <view class="cat-body">
+        <view class="cat-name">{{item.key}}</view>
+        <view class="cat-meta">{{item.count}} 个检查点 · 已记录 {{item.filled}} 个 · 隐患 {{item.hazard}} 条</view>
+      </view>
+      <view class="cat-arrow">›</view>
+    </view>
+  </block>
+
+  <!-- 第二步：该类下的检查点 -->
+  <block wx:elif="{{activeGroup}}">
+    <view class="group-head group-head-fixed">
+      <view class="back-chip" bindtap="backToCats">‹ 换个类型</view>
+      <text class="group-icon">{{activeGroup.icon}}</text>
+      <text class="group-name">{{activeGroup.key}}</text>
+      <text class="group-count">{{activeGroup.count}} 项</text>
+    </view>
+    <view class="ck-list">
+      <view class="ck-item" wx:for="{{activeGroup.items}}" wx:key="key" data-key="{{item.key}}" bindtap="openPoint">
+        <view class="ck-no">{{item.no}}</view>
+        <view class="ck-body">
+          <view class="ck-text">{{item.text}}</view>
+        </view>
+        <view class="ck-right">
+          <text class="ck-flag ck-flag-ok" wx:if="{{item.count > 0}}">{{item.count}} 条</text>
+          <text class="ck-flag" wx:else>未记录</text>
+        </view>
+      </view>
+    </view>
+    <view class="tip">点一个检查要点进去，可以录入 1 条或多条隐患。</view>
+  </block>
+
+  <view class="load-tip" wx:if="{{loadTip}}">{{loadTip}}</view>
+</view>

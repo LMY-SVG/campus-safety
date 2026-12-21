@@ -1,0 +1,69 @@
+<view class="page" wx:if="{{!unlocked}}">
+  <view class="card lock">
+    <view class="lock-icon">🔒</view>
+    <view class="lock-title">{{scopeName || '维修提报录入'}}</view>
+    <view class="lock-sub">由提报负责人维护：为已提报流程的维修单填写提报时间、维修完成时间、维修费用与备注。</view>
+    <input class="field-input" password placeholder="请输入管理口令" value="{{pwd}}" bindinput="onPwd" />
+    <button class="btn-primary" style="margin-top:24rpx;" bindtap="unlock">进入</button>
+  </view>
+</view>
+
+<view class="page" wx:else>
+  <view class="head">
+    <view class="head-title">{{scopeName || '维修提报录入'}}</view>
+    <view class="head-sub">已提报流程 {{list.length}} 单 · 点击卡片录入时间与费用</view>
+  </view>
+
+  <view class="card" wx:for="{{list}}" wx:key="id" data-id="{{item.id}}" bindtap="openEdit">
+    <view class="row between">
+      <view class="campus">{{item.campus_name}}</view>
+      <text class="tag {{item.finish_date ? 'tag-ok' : 'tag-warn'}}">{{item.finish_date ? '已完成' : '待完成'}}</text>
+    </view>
+    <view class="desc">{{item.description}}</view>
+    <view class="point">{{item.category}} · {{item.checkpoint}}</view>
+    <view class="meta">排查 {{item.inspector}} · {{item.inspect_date}}</view>
+    <view class="kv-line">提报时间：{{item.report_date || '未填'}}</view>
+    <view class="kv-line">完成时间：{{item.finish_date || '未填'}}</view>
+    <view class="kv-line">维修费用：{{item.cost === '' ? '未填' : item.cost}}</view>
+    <view class="kv-line" wx:if="{{item.remark}}">备注：{{item.remark}}</view>
+    <view class="edit-hint">点击录入 / 修改</view>
+  </view>
+
+  <view class="empty" wx:if="{{status === 'ready' && !list.length}}">暂无已提报流程的隐患</view>
+</view>
+
+<view class="sheet-mask" wx:if="{{editingShow && editing}}" bindtap="closeEdit">
+  <view class="sheet" catchtap="noop">
+    <view class="sheet-title">{{editing.campus_name}}</view>
+    <view class="sheet-sub">{{editing.description}}</view>
+
+    <view class="field">
+      <view class="field-label">维修提报时间</view>
+      <picker mode="date" value="{{editing.report_date}}" data-field="report_date" bindchange="pickDate">
+        <view class="picker-box">{{editing.report_date || '请选择日期'}}</view>
+      </picker>
+    </view>
+
+    <view class="field">
+      <view class="field-label">维修完成时间</view>
+      <picker mode="date" value="{{editing.finish_date}}" data-field="finish_date" bindchange="pickDate">
+        <view class="picker-box">{{editing.finish_date || '请选择日期'}}</view>
+      </picker>
+    </view>
+
+    <view class="field">
+      <view class="field-label">维修费用（元）</view>
+      <input class="field-input" type="digit" placeholder="如 54.53" value="{{editing.cost}}" data-field="cost" bindinput="onEditField" />
+    </view>
+
+    <view class="field">
+      <view class="field-label">备注</view>
+      <textarea class="field-textarea" style="height:120rpx;" placeholder="选填" value="{{editing.remark}}" data-field="remark" bindinput="onEditField" />
+    </view>
+
+    <view class="sheet-actions">
+      <button class="btn-plain" style="flex:1;margin-right:16rpx;" bindtap="closeEdit">取消</button>
+      <button class="btn-primary" style="flex:1;margin-left:16rpx;" bindtap="saveEdit">保存</button>
+    </view>
+  </view>
+</view>

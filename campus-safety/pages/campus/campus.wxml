@@ -1,0 +1,111 @@
+<view class="page" wx:if="{{campus}}">
+  <view class="head">
+    <view class="head-name">{{campus.name}}</view>
+    <view class="head-meta">{{campus.region}} · {{campus.area}}</view>
+    <view class="head-meta">开校财年 {{campus.fiscal_year}} · {{campus.grp}}</view>
+    <view class="head-row">
+      <view class="head-leader">校区负责人 {{campus.leader}}</view>
+      <text class="tag {{inspection ? 'tag-ok' : 'tag-todo'}}">{{inspection ? '已巡查' : '未巡查'}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="row between">
+      <view class="sec-title">排查信息</view>
+      <view class="link" bindtap="startInspect">去排查 ›</view>
+    </view>
+    <block wx:if="{{inspection}}">
+      <view class="kv">
+        <text class="kv-k">排查人</text>
+        <text class="kv-v">{{inspection.inspector}}</text>
+      </view>
+      <view class="kv">
+        <text class="kv-k">排查日期</text>
+        <text class="kv-v">{{inspection.inspect_date}}</text>
+      </view>
+    </block>
+    <view class="empty-inline" wx:else>还没有排查记录，点击「去排查」开始。</view>
+  </view>
+
+  <view class="grid">
+    <view class="grid-item" bindtap="startInspect">
+      <view class="grid-icon">🔍</view>
+      <view class="grid-title">隐患排查</view>
+      <view class="grid-num">{{hazardCount}} 项</view>
+    </view>
+    <view class="grid-item" bindtap="openIdle">
+      <view class="grid-icon">📦</view>
+      <view class="grid-title">闲置物品</view>
+      <view class="grid-num">{{idleCount}} 项</view>
+    </view>
+    <view class="grid-item" bindtap="openRepair">
+      <view class="grid-icon">🛠️</view>
+      <view class="grid-title">已帮助维修</view>
+      <view class="grid-num">{{repairCount}} 条</view>
+    </view>
+    <view class="grid-item" bindtap="openTrack">
+      <view class="grid-icon">📌</view>
+      <view class="grid-title">维修跟踪</view>
+      <view class="grid-num">{{pendingCount}} 待定</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="row between">
+      <view class="sec-title">隐患清单</view>
+      <view class="sec-right">
+        <text class="muted small">{{hazardCount}} 项</text>
+        <view class="link" wx:if="{{trackedCount > 0}}" bindtap="openAdmin">提报录入 ›</view>
+      </view>
+    </view>
+    <view class="hz" wx:for="{{hazards}}" wx:key="id">
+      <view class="hz-top">
+        <text class="tag tag-info">{{item.category}}</text>
+        <text class="tag {{item.suggestion === '申请紧急维修' ? 'tag-danger' : (item.suggestion === '申请维修' ? 'tag-warn' : 'tag-todo')}}">{{item.suggestion}}</text>
+        <text class="tag tag-ok" wx:if="{{item.track_status}}">{{item.track_status}}</text>
+      </view>
+      <view class="hz-desc">{{item.description}}</view>
+      <view class="hz-meta">{{item.checkpoint}}</view>
+      <view class="hz-meta" wx:if="{{item.imageCount > 0}}">图片 {{item.imageCount}} 张</view>
+      <view class="hz-meta" wx:if="{{item.report_date || item.finish_date || item.cost}}">
+        提报 {{item.report_date || '-'}} · 完成 {{item.finish_date || '-'}} · 费用 {{item.cost || '-'}} 元
+      </view>
+    </view>
+    <view class="empty-inline" wx:if="{{!hazardCount}}">暂无隐患记录</view>
+  </view>
+
+  <view class="urge-card" wx:if="{{pendingCount > 0}}">
+    <view class="urge-left">
+      <view class="urge-title">还有 {{pendingCount}} 项待维修</view>
+      <view class="urge-sub">催办校区负责人 {{campus.leader}} 尽快处理</view>
+    </view>
+    <view class="urge-btn" bindtap="openUrge">催办</view>
+  </view>
+
+  <view class="sheet-mask" wx:if="{{urgeShow}}" bindtap="closeUrge">
+    <view class="sheet" catchtap="noop">
+      <view class="sheet-title">催办 {{campus.leader}}</view>
+      <view class="sheet-sub">{{campus.name}} · 待维修 {{pendingCount}} 项</view>
+      <view class="field-label">催办方式</view>
+      <view class="methods">
+        <view class="method {{urgeMethod === item ? 'method-on' : ''}}" wx:for="{{urgeMethods}}" wx:key="*this" data-m="{{item}}" bindtap="pickMethod">{{item}}</view>
+      </view>
+      <view class="field-label">催办内容（可复制发送）</view>
+      <view class="urge-text">{{urgeText}}</view>
+      <view class="field-label">备注</view>
+      <textarea class="field-textarea" style="height:110rpx;" placeholder="如已电话沟通，对方承诺 12.25 前处理" value="{{urgeNote}}" bindinput="onUrgeNote" />
+      <view class="sheet-actions">
+        <button class="btn-plain" style="flex:1;margin-right:16rpx;" bindtap="copyUrge">复制文案</button>
+        <button class="btn-primary" style="flex:1;" bindtap="submitUrge">记录催办</button>
+      </view>
+    </view>
+  </view>
+</view>
+
+<view class="page" wx:elif="{{status === 'loading'}}">
+  <view class="loading">加载中…</view>
+</view>
+
+<view class="page" wx:else>
+  <view class="error-text">{{errorText}}</view>
+</view>

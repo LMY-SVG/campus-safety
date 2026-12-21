@@ -1,0 +1,107 @@
+.head {
+  background: linear-gradient(140deg, #1b3a6b 0%, #2f6bff 100%);
+  border-radius: 22rpx;
+  padding: 26rpx;
+  color: #ffffff;
+  margin-bottom: 20rpx;
+}
+
+.head-title {
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.head-sub {
+  font-size: 22rpx;
+  opacity: 0.82;
+  margin-top: 6rpx;
+}
+
+.tabs {
+  display: flex;
+  margin-top: 20rpx;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 12rpx;
+  padding: 6rpx;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  height: 60rpx;
+  line-height: 60rpx;
+  font-size: 25rpx;
+  border-radius: 10rpx;
+  opacity: 0.85;
+}
+
+.tab-on {
+  background: #ffffff;
+  color: #1b3a6b;
+  font-weight: 700;
+  opacity: 1;
+}
+
+.campus {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #1b3a6b;
+}
+
+.desc {
+  font-size: 28rpx;
+  color: #16202e;
+  margin-top: 12rpx;
+  line-height: 1.6;
+}
+
+.point {
+  font-size: 22rpx;
+  color: #7b8798;
+  margin-top: 8rpx;
+  line-height: 1.5;
+}
+
+.meta {
+  font-size: 22rpx;
+  color: #93a1b5;
+  margin-top: 8rpx;
+}
+
+.actions {
+  display: flex;
+  margin-top: 20rpx;
+}
+
+.act {
+  flex: 1;
+  height: 72rpx;
+  line-height: 72rpx;
+  text-align: center;
+  border-radius: 14rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.act-report {
+  background: #2f6bff;
+  color: #ffffff;
+  margin-right: 16rpx;
+}
+
+.act-skip {
+  background: #f2f4f8;
+  color: #52607a;
+}
+
+.act-plain {
+  background: #f2f4f8;
+  color: #52607a;
+  margin-right: 16rpx;
+  font-weight: 500;
+  font-size: 24rpx;
+}
+
+.act-plain:last-child {
+  margin-right: 0;
+}

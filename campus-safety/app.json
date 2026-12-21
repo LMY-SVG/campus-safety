@@ -1,0 +1,23 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/campus/campus",
+    "pages/inspect/inspect",
+    "pages/hazard/hazard",
+    "pages/idle/idle",
+    "pages/repair/repair",
+    "pages/track/track",
+    "pages/admin/admin"
+  ],
+  "window": {
+    "navigationBarTitleText": "校区安全巡查",
+    "navigationBarBackgroundColor": "#1B3A6B",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F2F4F8",
+    "backgroundTextStyle": "dark",
+    "enablePullDownRefresh": false
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

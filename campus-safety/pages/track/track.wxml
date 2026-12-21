@@ -1,0 +1,44 @@
+<view class="page">
+  <view class="head">
+    <view class="head-title">维修跟踪</view>
+    <view class="head-sub">{{campusName}} · 逐单确认是否提报维修流程</view>
+    <view class="tabs">
+      <view class="tab {{filter === 'pending' ? 'tab-on' : ''}}" data-f="pending" bindtap="onFilter">待确认 {{pending.length}}</view>
+      <view class="tab {{filter === 'decided' ? 'tab-on' : ''}}" data-f="decided" bindtap="onFilter">已确认 {{decided.length}}</view>
+    </view>
+  </view>
+
+  <block wx:if="{{filter === 'pending'}}">
+    <view class="card" wx:for="{{pending}}" wx:key="id">
+      <view class="row between">
+        <view class="campus">{{item.campus_name}}</view>
+        <text class="tag {{item.suggestion === '申请紧急维修' ? 'tag-danger' : 'tag-warn'}}">{{item.suggestion}}</text>
+      </view>
+      <view class="desc">{{item.description}}</view>
+      <view class="point">{{item.category}} · {{item.checkpoint}}</view>
+      <view class="meta">排查人 {{item.inspector}} · {{item.inspect_date}}<text wx:if="{{item.imageCount}}"> · 图片 {{item.imageCount}} 张</text></view>
+      <view class="actions">
+        <view class="act act-report" data-id="{{item.id}}" data-s="已提报流程" bindtap="setStatus">已提报流程</view>
+        <view class="act act-skip" data-id="{{item.id}}" data-s="不提报流程" bindtap="setStatus">不提报流程</view>
+      </view>
+    </view>
+    <view class="empty" wx:if="{{!pending.length}}">没有待确认的维修单</view>
+  </block>
+
+  <block wx:else>
+    <view class="card" wx:for="{{decided}}" wx:key="id">
+      <view class="row between">
+        <view class="campus">{{item.campus_name}}</view>
+        <text class="tag {{item.track_status === '已提报流程' ? 'tag-info' : 'tag-todo'}}">{{item.track_status}}</text>
+      </view>
+      <view class="desc">{{item.description}}</view>
+      <view class="point">{{item.category}} · {{item.checkpoint}}</view>
+      <view class="meta" wx:if="{{item.report_date || item.finish_date}}">提报 {{item.report_date || '-'}} · 完成 {{item.finish_date || '-'}} · 费用 {{item.cost || '-'}}</view>
+      <view class="actions">
+        <view class="act act-plain" data-id="{{item.id}}" data-s="已提报流程" bindtap="setStatus">改为已提报</view>
+        <view class="act act-plain" data-id="{{item.id}}" data-s="不提报流程" bindtap="setStatus">改为不提报</view>
+      </view>
+    </view>
+    <view class="empty" wx:if="{{!decided.length}}">还没有已确认的维修单</view>
+  </block>
+</view>

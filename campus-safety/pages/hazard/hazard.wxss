@@ -1,0 +1,213 @@
+.head {
+  background: linear-gradient(140deg, #1b3a6b 0%, #2f6bff 100%);
+  border-radius: 22rpx;
+  padding: 26rpx;
+  color: #ffffff;
+}
+
+.head-cat {
+  font-size: 23rpx;
+  opacity: 0.85;
+}
+
+.head-point {
+  font-size: 30rpx;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-top: 10rpx;
+}
+
+.head-sub {
+  font-size: 21rpx;
+  opacity: 0.78;
+  margin-top: 10rpx;
+}
+
+.add-bar {
+  margin: 20rpx 0 6rpx;
+}
+
+.hz-card {
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  margin-bottom: 16rpx;
+  box-shadow: 0 6rpx 18rpx rgba(22, 32, 46, 0.045);
+}
+
+.hz-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hz-no {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #2f6bff;
+}
+
+.hz-right {
+  display: flex;
+  align-items: center;
+}
+
+.hz-del {
+  font-size: 22rpx;
+  color: #a6b1c2;
+  margin-left: 16rpx;
+}
+
+.hz-desc {
+  font-size: 27rpx;
+  color: #16202e;
+  line-height: 1.6;
+  margin-top: 12rpx;
+}
+
+.thumbs {
+  display: flex;
+  align-items: center;
+  margin-top: 14rpx;
+}
+
+.thumb {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 12rpx;
+  margin-right: 12rpx;
+  background: #f2f4f8;
+}
+
+.thumb-more {
+  font-size: 21rpx;
+  color: #98a4b6;
+}
+
+.hz-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14rpx;
+  border-top: 2rpx solid #f5f7fb;
+  padding-top: 12rpx;
+}
+
+.hz-meta {
+  font-size: 21rpx;
+  color: #98a4b6;
+}
+
+.hz-edit {
+  font-size: 23rpx;
+  color: #2f6bff;
+}
+
+.empty {
+  text-align: center;
+  font-size: 23rpx;
+  color: #9aa6b8;
+  padding: 40rpx 20rpx;
+}
+
+.sheet-mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: rgba(15, 23, 36, 0.5);
+  z-index: 90;
+  display: flex;
+  align-items: flex-end;
+}
+
+.sheet {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 28rpx 28rpx 0 0;
+  padding: 28rpx 28rpx 40rpx;
+  box-sizing: border-box;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.sheet-title {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #16202e;
+  margin-bottom: 20rpx;
+}
+
+.imgs {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 20rpx;
+}
+
+.img-box {
+  position: relative;
+  width: 150rpx;
+  height: 150rpx;
+  margin: 0 14rpx 14rpx 0;
+  border-radius: 12rpx;
+  overflow: hidden;
+  background: #f2f4f8;
+}
+
+.img {
+  width: 150rpx;
+  height: 150rpx;
+}
+
+.img-del {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 40rpx;
+  height: 40rpx;
+  background: rgba(15, 23, 36, 0.6);
+  color: #ffffff;
+  text-align: center;
+  line-height: 36rpx;
+  font-size: 26rpx;
+  border-bottom-left-radius: 12rpx;
+}
+
+.img-add {
+  width: 150rpx;
+  height: 150rpx;
+  border: 2rpx dashed #cfd8e6;
+  border-radius: 12rpx;
+  color: #93a1b5;
+  font-size: 56rpx;
+  text-align: center;
+  line-height: 146rpx;
+}
+
+.methods {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 10rpx;
+}
+
+.method {
+  padding: 12rpx 24rpx;
+  border-radius: 100rpx;
+  border: 2rpx solid #e5eaf2;
+  font-size: 25rpx;
+  color: #52607a;
+  margin: 0 14rpx 14rpx 0;
+}
+
+.method-on {
+  background: #eef3ff;
+  border-color: #2f6bff;
+  color: #2f6bff;
+  font-weight: 600;
+}
+
+.sheet-actions {
+  display: flex;
+  margin-top: 20rpx;
+}

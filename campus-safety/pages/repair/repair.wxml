@@ -1,0 +1,68 @@
+<view class="page">
+  <view class="card">
+    <view class="sec-title">已帮助维修</view>
+    <view class="sec-sub">{{campus.name}} · 巡查人员已现场协助完成的维修</view>
+    <view class="btn-ghost" bindtap="toggleForm">{{showForm ? '收起填写' : '+ 新增一条已维修记录'}}</view>
+  </view>
+
+  <view class="card" wx:if="{{showForm}}">
+    <view class="field">
+      <view class="field-label">维修位置</view>
+      <input class="field-input" placeholder="如：1号教室 / 前台" value="{{form.location}}" data-field="location" bindinput="onField" />
+    </view>
+    <view class="field">
+      <view class="field-label">维修内容</view>
+      <input class="field-input" placeholder="如：门合页重新紧固" value="{{form.content}}" data-field="content" bindinput="onField" />
+    </view>
+    <view class="field">
+      <view class="field-label">数量</view>
+      <input class="field-input" type="number" placeholder="如：2" value="{{form.qty}}" data-field="qty" bindinput="onField" />
+    </view>
+
+    <view class="field-label">维修前图片</view>
+    <view class="imgs">
+      <view class="img-box" wx:for="{{beforeImages}}" wx:key="path">
+        <image class="img" src="{{item.url}}" mode="aspectFill" data-url="{{item.url}}" data-type="beforeForm" bindtap="preview" />
+        <view class="img-del" data-idx="{{index}}" catchtap="removeBefore">×</view>
+      </view>
+      <view class="img-add" bindtap="addBefore" wx:if="{{beforeImages.length < 6}}">+</view>
+    </view>
+
+    <view class="field-label">维修后图片</view>
+    <view class="imgs">
+      <view class="img-box" wx:for="{{afterImages}}" wx:key="path">
+        <image class="img" src="{{item.url}}" mode="aspectFill" data-url="{{item.url}}" data-type="afterForm" bindtap="preview" />
+        <view class="img-del" data-idx="{{index}}" catchtap="removeAfter">×</view>
+      </view>
+      <view class="img-add" bindtap="addAfter" wx:if="{{afterImages.length < 6}}">+</view>
+    </view>
+
+    <button class="btn-primary" style="margin-top:20rpx;" bindtap="submit">保存</button>
+  </view>
+
+  <view class="card" wx:for="{{list}}" wx:key="id" wx:for-index="ri">
+    <view class="row between">
+      <view class="rep-loc">{{item.location}}</view>
+      <text class="rep-date">{{item.repair_date}}</text>
+    </view>
+    <view class="rep-content">{{item.content}}</view>
+    <view class="rep-meta">数量 {{item.qty || '-'}} · 记录人 {{item.inspector}}</view>
+    <view class="rep-imgs" wx:if="{{item.beforeUrls.length || item.afterUrls.length}}">
+      <view class="rep-group" wx:if="{{item.beforeUrls.length}}">
+        <view class="rep-label">维修前</view>
+        <view class="rep-thumbs">
+          <image class="thumb" wx:for="{{item.beforeUrls}}" wx:for-item="u" wx:key="*this" src="{{u}}" mode="aspectFill" data-url="{{u}}" data-type="before" data-idx="{{ri}}" bindtap="preview" />
+        </view>
+      </view>
+      <view class="rep-group" wx:if="{{item.afterUrls.length}}">
+        <view class="rep-label">维修后</view>
+        <view class="rep-thumbs">
+          <image class="thumb" wx:for="{{item.afterUrls}}" wx:for-item="u" wx:key="*this" src="{{u}}" mode="aspectFill" data-url="{{u}}" data-type="after" data-idx="{{ri}}" bindtap="preview" />
+        </view>
+      </view>
+    </view>
+    <view class="rep-del" data-id="{{item.id}}" bindtap="remove">删除</view>
+  </view>
+
+  <view class="empty" wx:if="{{status === 'ready' && !list.length && !showForm}}">还没有已帮助维修的记录</view>
+</view>

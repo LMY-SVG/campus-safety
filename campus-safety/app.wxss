@@ -1,0 +1,170 @@
+page {
+  min-height: 100%;
+  background: #f2f4f8;
+  color: #16202e;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+button {
+  border-radius: 16rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+button::after {
+  border: none;
+}
+
+.page {
+  padding: 0 24rpx 48rpx;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 22rpx;
+  padding: 26rpx;
+  box-shadow: 0 6rpx 20rpx rgba(22, 32, 46, 0.05);
+  margin-bottom: 20rpx;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.between {
+  justify-content: space-between;
+}
+
+.muted {
+  color: #6b7a90;
+}
+
+.small {
+  font-size: 24rpx;
+}
+
+.tiny {
+  font-size: 22rpx;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4rpx 14rpx;
+  border-radius: 100rpx;
+  font-size: 22rpx;
+  line-height: 1.6;
+}
+
+.tag-ok {
+  background: #e6f7ee;
+  color: #12a150;
+}
+
+.tag-todo {
+  background: #eef1f6;
+  color: #6b7a90;
+}
+
+.tag-warn {
+  background: #fff3e0;
+  color: #d97706;
+}
+
+.tag-danger {
+  background: #fdecec;
+  color: #d92d20;
+}
+
+.tag-info {
+  background: #e8f0ff;
+  color: #2f6bff;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2f6bff, #1b4fd8);
+  color: #ffffff;
+  height: 88rpx;
+  line-height: 88rpx;
+  text-align: center;
+  border-radius: 16rpx;
+}
+
+.btn-ghost {
+  background: #ffffff;
+  color: #2f6bff;
+  border: 2rpx solid #cfdcff;
+  height: 84rpx;
+  line-height: 80rpx;
+  text-align: center;
+  border-radius: 16rpx;
+}
+
+.btn-plain {
+  background: #ffffff;
+  color: #3a4a60;
+  border: 2rpx solid #e5eaf2;
+  height: 84rpx;
+  line-height: 80rpx;
+  text-align: center;
+  border-radius: 16rpx;
+}
+
+.empty {
+  padding: 90rpx 0;
+  text-align: center;
+  color: #93a1b5;
+  font-size: 26rpx;
+}
+
+.divider {
+  height: 2rpx;
+  background: #eef1f6;
+  margin: 20rpx 0;
+}
+
+.field {
+  margin-bottom: 22rpx;
+}
+
+.field-label {
+  font-size: 26rpx;
+  color: #445068;
+  margin-bottom: 12rpx;
+}
+
+.field-input {
+  background: #f6f8fc;
+  border: 2rpx solid #e9eef7;
+  border-radius: 14rpx;
+  padding: 18rpx 20rpx;
+  font-size: 28rpx;
+  min-height: 44rpx;
+}
+
+.field-textarea {
+  background: #f6f8fc;
+  border: 2rpx solid #e9eef7;
+  border-radius: 14rpx;
+  padding: 18rpx 20rpx;
+  font-size: 28rpx;
+  width: 100%;
+  box-sizing: border-box;
+  height: 160rpx;
+}
+
+.picker-box {
+  background: #f6f8fc;
+  border: 2rpx solid #e9eef7;
+  border-radius: 14rpx;
+  padding: 18rpx 20rpx;
+  font-size: 28rpx;
+  color: #16202e;
+}

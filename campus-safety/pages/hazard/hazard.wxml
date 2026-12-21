@@ -1,0 +1,82 @@
+<view class="page">
+  <view class="head">
+    <view class="head-cat">{{icon}} {{category}}</view>
+    <view class="head-point">{{checkpoint}}</view>
+    <view class="head-sub">{{campus.name}} · 已录 {{list.length}} 条隐患</view>
+  </view>
+
+  <view class="add-bar">
+    <button class="btn-primary" bindtap="openNew">＋ 新增一条隐患描述</button>
+  </view>
+
+  <view class="hz-card" wx:for="{{list}}" wx:key="id">
+    <view class="hz-head">
+      <view class="hz-no">隐患描述{{item.no}}</view>
+      <view class="hz-right">
+        <text class="tag {{item.suggestion === '申请紧急维修' ? 'tag-danger' : (item.suggestion === '申请维修' ? 'tag-warn' : 'tag-todo')}}">{{item.suggestion}}</text>
+        <text class="hz-del" data-id="{{item.id}}" catchtap="removeOne">删除</text>
+      </view>
+    </view>
+    <view class="hz-desc" data-id="{{item.id}}" bindtap="openEdit">{{item.description}}</view>
+    <view class="thumbs" wx:if="{{item.imageCount > 0}}">
+      <image
+        class="thumb"
+        wx:for="{{item.thumbs}}"
+        wx:for-item="url"
+        wx:key="*this"
+        src="{{url}}"
+        mode="aspectFill"
+        data-id="{{item.id}}"
+        data-url="{{url}}"
+        catchtap="previewThumb"
+      />
+      <text class="thumb-more" wx:if="{{item.imageCount > 3}}">共 {{item.imageCount}} 张</text>
+    </view>
+    <view class="hz-foot">
+      <text class="hz-meta">{{item.inspector}} · {{item.inspect_date}}</text>
+      <text class="hz-edit" data-id="{{item.id}}" bindtap="openEdit">编辑</text>
+    </view>
+  </view>
+
+  <view class="empty" wx:if="{{status === 'ready' && !list.length}}">这个检查要点还没有隐患记录，点上面按钮新增。</view>
+</view>
+
+<view class="sheet-mask" wx:if="{{editorShow && editor}}" bindtap="closeEditor">
+  <view class="sheet" catchtap="noop">
+    <view class="sheet-title">隐患描述{{editor.no}}</view>
+
+    <view class="field-label">隐患描述（位置 · 现象 · 数量）</view>
+    <textarea
+      class="field-textarea"
+      placeholder="例：1 号教室前门 2 个合页松动，关门有明显异响"
+      value="{{editor.desc}}"
+      bindinput="onDesc"
+      maxlength="300"
+    />
+
+    <view class="field-label">隐患图片</view>
+    <view class="imgs">
+      <view class="img-box" wx:for="{{editor.images}}" wx:key="path">
+        <image class="img" src="{{item.url || item.path}}" mode="aspectFill" data-url="{{item.url || item.path}}" bindtap="previewImage" />
+        <view class="img-del" data-idx="{{index}}" catchtap="removeImage">×</view>
+      </view>
+      <view class="img-add" bindtap="addImage" wx:if="{{editor.images.length < 6}}">+</view>
+    </view>
+
+    <view class="field-label">意见及建议</view>
+    <view class="methods">
+      <view
+        class="method {{editor.suggestion === item ? 'method-on' : ''}}"
+        wx:for="{{suggestions}}"
+        wx:key="*this"
+        data-s="{{item}}"
+        bindtap="pickSuggestion"
+      >{{item}}</view>
+    </view>
+
+    <view class="sheet-actions">
+      <button class="btn-plain" style="flex:1;margin-right:16rpx;" bindtap="closeEditor">取消</button>
+      <button class="btn-primary" style="flex:1.4;" bindtap="saveEditor">保存</button>
+    </view>
+  </view>
+</view>

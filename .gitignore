@@ -1,0 +1,33 @@
+# 依赖（clone 后 npm install 重建）
+node_modules/
+**/node_modules/
+
+# ===== 真实业务数据与内部信息，公开仓库不提交 =====
+# WorkBuddy 本地工作笔记、应用登记、同步运行态
+.workbuddy/
+.wbapp_*.genie
+# 146 个真实校区清单（含校区负责人姓名）
+campus-safety/utils/campuses.js
+campuses.json
+batch_*.json
+seed.sql
+ddl.b64
+
+# 运行态 / 日志
+*.log
+
+# 密钥与环境变量（严禁提交）
+.env
+.env.*
+!.env.example
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 微信开发者工具本地私有配置
+project.private.config.json
