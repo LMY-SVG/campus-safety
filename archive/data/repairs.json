@@ -768,5 +768,23 @@
   "repair_date": "2026-12-29",
   "updated_at": "2026-12-29T11:51:32.821962+08:00",
   "created_at": "2026-12-29T11:51:32.821962+08:00"
+ },
+ {
+  "id": "e333ae38-2515-49d9-88e6-ee5577b4fa62",
+  "campus_id": "C009",
+  "campus_name": "成都创意山小学中心校",
+  "location": "11号教室",
+  "content": "螺丝紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798517447393-vum42a.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798517448997-uplcqa.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T12:10:49.81846+08:00",
+  "created_at": "2026-12-29T12:10:49.81846+08:00"
  }
 ]
