@@ -841,5 +841,59 @@
   "repair_date": "2026-12-29",
   "updated_at": "2026-12-29T15:05:38.027498+08:00",
   "created_at": "2026-12-29T15:05:38.027498+08:00"
+ },
+ {
+  "id": "5b7c7075-17f1-4e50-9027-2495b21a226f",
+  "campus_id": "C014",
+  "campus_name": "成都一品天下中心校",
+  "location": "09教室",
+  "content": "门锁",
+  "qty": 12,
+  "before_images": [
+   "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/repair-before/1798528177941-9r2tm4.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/repair-after/1798528179124-63tlpx.jpg"
+  ],
+  "inspector": "吴长春",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T15:09:40.157525+08:00",
+  "created_at": "2026-12-29T15:09:40.157525+08:00"
+ },
+ {
+  "id": "04c9f26c-dc37-4100-8d1e-274223973882",
+  "campus_id": "C030",
+  "campus_name": "龙泉大面中心校",
+  "location": "4号教室",
+  "content": "平板灯归位",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798530651200-ep5sbb.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798530652504-cfzc24.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T15:50:53.14228+08:00",
+  "created_at": "2026-12-29T15:50:53.14228+08:00"
+ },
+ {
+  "id": "bc3613a5-c682-4a0f-af78-73c208188d41",
+  "campus_id": "C006",
+  "campus_name": "成都麦浪中学中心校",
+  "location": "女卫",
+  "content": "顶面铝扣板",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798534117946-latsde.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798534119288-uf7ngl.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T16:48:40.439633+08:00",
+  "created_at": "2026-12-29T16:48:40.439633+08:00"
  }
 ]

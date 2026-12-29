@@ -78,5 +78,19 @@
    "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798442357814-xa93xd.jpg",
    "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798442358957-fbdisi.jpg"
   ]
+ },
+ {
+  "id": "b85ffe25-0f61-4f94-8e6c-55964560e396",
+  "campus_id": "C014",
+  "campus_name": "成都一品天下中心校",
+  "has_item": false,
+  "item_name": "无",
+  "model": null,
+  "qty": null,
+  "inspector": "吴长春",
+  "inspect_date": "2026-12-29",
+  "updated_at": "2026-12-29T15:18:03.649893+08:00",
+  "created_at": "2026-12-29T15:18:03.649893+08:00",
+  "images": []
  }
 ]
