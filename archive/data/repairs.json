@@ -786,5 +786,60 @@
   "repair_date": "2026-12-29",
   "updated_at": "2026-12-29T12:10:49.81846+08:00",
   "created_at": "2026-12-29T12:10:49.81846+08:00"
+ },
+ {
+  "id": "90dde81c-6c5b-4eca-bfc0-1730b0fb2cee",
+  "campus_id": "C034",
+  "campus_name": "龙泉青台山中心校",
+  "location": "洗手台柜门",
+  "content": "柜门铰链重新紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798526467702-dkhsx6.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798526469160-s44ef2.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798526470574-5tg5sk.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T14:41:11.160553+08:00",
+  "created_at": "2026-12-29T14:41:11.160553+08:00"
+ },
+ {
+  "id": "35b27183-d7b9-4746-bdd1-e86ac600ee5e",
+  "campus_id": "C014",
+  "campus_name": "成都一品天下中心校",
+  "location": "04教室",
+  "content": "门锁",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/repair-before/1798527893701-7qb9lw.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/repair-after/1798527895010-qrk3jh.jpg"
+  ],
+  "inspector": "吴长春",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T15:04:56.208019+08:00",
+  "created_at": "2026-12-29T15:04:56.208019+08:00"
+ },
+ {
+  "id": "2bfca516-f756-4b3a-a947-46f2c25d1a1d",
+  "campus_id": "C014",
+  "campus_name": "成都一品天下中心校",
+  "location": "08教室",
+  "content": "门锁",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/repair-before/1798527935549-jtjkph.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/repair-after/1798527936749-mdq8ni.jpg"
+  ],
+  "inspector": "吴长春",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T15:05:38.027498+08:00",
+  "created_at": "2026-12-29T15:05:38.027498+08:00"
  }
 ]
