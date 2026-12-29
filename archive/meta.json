@@ -1,11 +1,11 @@
 {
- "exported_at": "2026-12-29T12:38:14.757298+08:00",
+ "exported_at": "2026-12-29T13:06:19.766616+08:00",
  "table_counts": {
-  "hazards": 411,
+  "hazards": 412,
   "repairs": 43,
   "idle_items": 5
  },
- "summary_rows": 452,
- "images": 672,
+ "summary_rows": 453,
+ "images": 676,
  "missing_images": 0
 }
