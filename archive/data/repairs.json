@@ -614,5 +614,59 @@
   "repair_date": "2026-12-29",
   "updated_at": "2026-12-29T11:15:34.737162+08:00",
   "created_at": "2026-12-29T11:15:34.737162+08:00"
+ },
+ {
+  "id": "473929cd-2534-4a1c-9441-a8e6e86ccb67",
+  "campus_id": "C088",
+  "campus_name": "成都簇桥中心校",
+  "location": "教育咨询室",
+  "content": "门把手紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxTs3xe-6RTlgaDYcubAD8Ts/repair-before/1798514828832-7kr4q9.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxTs3xe-6RTlgaDYcubAD8Ts/repair-after/1798514832649-9skxrf.jpg"
+  ],
+  "inspector": "包波罗",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T11:27:16.102268+08:00",
+  "created_at": "2026-12-29T11:27:16.102268+08:00"
+ },
+ {
+  "id": "ee5a16cf-ec0b-49c9-93bc-fe88bf18e8ee",
+  "campus_id": "C088",
+  "campus_name": "成都簇桥中心校",
+  "location": "教师休息室",
+  "content": "门把手紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxTs3xe-6RTlgaDYcubAD8Ts/repair-before/1798514919730-15phgh.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxTs3xe-6RTlgaDYcubAD8Ts/repair-after/1798514927411-gxzxmy.jpg"
+  ],
+  "inspector": "包波罗",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T11:28:55.412161+08:00",
+  "created_at": "2026-12-29T11:28:55.412161+08:00"
+ },
+ {
+  "id": "bb03f3f3-63a0-4d0c-b02b-842cc75afa1c",
+  "campus_id": "C088",
+  "campus_name": "成都簇桥中心校",
+  "location": "2号教室",
+  "content": "门把手紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxTs3xe-6RTlgaDYcubAD8Ts/repair-before/1798515047655-bcfj8i.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxTs3xe-6RTlgaDYcubAD8Ts/repair-after/1798515049187-mwq8yi.jpg"
+  ],
+  "inspector": "包波罗",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T11:30:50.695971+08:00",
+  "created_at": "2026-12-29T11:30:50.695971+08:00"
  }
 ]
