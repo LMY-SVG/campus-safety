@@ -596,5 +596,23 @@
   "repair_date": "2026-12-29",
   "updated_at": "2026-12-29T11:12:54.762185+08:00",
   "created_at": "2026-12-29T11:12:54.762185+08:00"
+ },
+ {
+  "id": "82e8aeb0-ba3f-4f29-8970-61b6dcce9f5f",
+  "campus_id": "C035",
+  "campus_name": "温江光华国际中心校",
+  "location": "16号教室",
+  "content": "门把手重新紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798514132351-mnmezl.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798514134000-c8ct8d.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-29",
+  "updated_at": "2026-12-29T11:15:34.737162+08:00",
+  "created_at": "2026-12-29T11:15:34.737162+08:00"
  }
 ]
