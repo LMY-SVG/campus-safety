@@ -175,5 +175,21 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/idle/1798612058575-bkqj0f.jpg",
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/idle/1798612059922-qo6gfb.jpg"
   ]
+ },
+ {
+  "id": "311d7c48-fd6b-4b03-b71a-bd1f86442ff5",
+  "campus_id": "C036",
+  "campus_name": "温江柳城中心校",
+  "has_item": true,
+  "item_name": "投影仪",
+  "model": "PT-X3270STC ，SONY—VPL-EX570",
+  "qty": 2,
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "updated_at": "2026-12-30T15:05:52.052729+08:00",
+  "created_at": "2026-12-30T15:05:52.052729+08:00",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/idle/1798614350830-aomgze.jpg"
+  ]
  }
 ]

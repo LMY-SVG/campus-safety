@@ -1204,5 +1204,60 @@
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T14:35:58.541681+08:00",
   "created_at": "2026-12-30T14:35:58.541681+08:00"
+ },
+ {
+  "id": "218f9d8a-81db-4d64-b4ab-7ce052f2e424",
+  "campus_id": "C036",
+  "campus_name": "温江柳城中心校",
+  "location": "1号教室",
+  "content": "门把手重新紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798612888820-jqrw02.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798612890772-dtsrrj.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798612892365-xzi6gr.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T14:41:32.906042+08:00",
+  "created_at": "2026-12-30T14:41:32.906042+08:00"
+ },
+ {
+  "id": "566e6cc9-caa0-4ea2-9dd6-918eb15871c9",
+  "campus_id": "C004",
+  "campus_name": "成都万年场中心校",
+  "location": "10号教室",
+  "content": "锁芯紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798612901327-c5kajs.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798612902382-3oe65y.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T14:41:43.088438+08:00",
+  "created_at": "2026-12-30T14:41:43.088438+08:00"
+ },
+ {
+  "id": "a55d3560-63ad-40c7-bd48-ca68353641c7",
+  "campus_id": "C004",
+  "campus_name": "成都万年场中心校",
+  "location": "V03小班教室",
+  "content": "锁芯紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798613022385-tsqwi9.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798613023653-0ixaxj.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T14:43:44.647849+08:00",
+  "created_at": "2026-12-30T14:43:44.647849+08:00"
  }
 ]
