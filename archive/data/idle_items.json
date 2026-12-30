@@ -108,5 +108,55 @@
   "images": [
    "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/idle/1798539420796-0kf7eu.jpg"
   ]
+ },
+ {
+  "id": "fa45be89-921e-4665-9f7d-f945ce999d77",
+  "campus_id": "C028",
+  "campus_name": "郫都犀浦实验中心校",
+  "has_item": true,
+  "item_name": "电视",
+  "model": "50LE6535CN ",
+  "qty": 1,
+  "inspector": "杨青",
+  "inspect_date": "2026-12-30",
+  "updated_at": "2026-12-30T12:01:49.842607+08:00",
+  "created_at": "2026-12-30T12:01:49.842607+08:00",
+  "images": [
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798603308449-qlzvit.jpg"
+  ]
+ },
+ {
+  "id": "91a7d4f9-8b23-4b9b-9263-b6c6987c35d9",
+  "campus_id": "C028",
+  "campus_name": "郫都犀浦实验中心校",
+  "has_item": true,
+  "item_name": "电脑",
+  "model": "241V8W/93",
+  "qty": 1,
+  "inspector": "杨青",
+  "inspect_date": "2026-12-30",
+  "updated_at": "2026-12-30T12:01:49.949508+08:00",
+  "created_at": "2026-12-30T12:01:49.949508+08:00",
+  "images": [
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798603308453-j27vdn.jpg",
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798603309453-ybl1j3.jpg"
+  ]
+ },
+ {
+  "id": "98e78fed-f2e3-46b8-98a6-feeff3b19c00",
+  "campus_id": "C028",
+  "campus_name": "郫都犀浦实验中心校",
+  "has_item": true,
+  "item_name": "电脑",
+  "model": "241V8W/93",
+  "qty": 1,
+  "inspector": "杨青",
+  "inspect_date": "2026-12-30",
+  "updated_at": "2026-12-30T12:01:50.068108+08:00",
+  "created_at": "2026-12-30T12:01:50.068108+08:00",
+  "images": [
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798603308455-6qeqn7.jpg",
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798603309573-1yqs5f.jpg"
+  ]
  }
 ]

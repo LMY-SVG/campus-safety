@@ -1030,5 +1030,115 @@
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T11:35:39.963488+08:00",
   "created_at": "2026-12-30T11:35:39.963488+08:00"
+ },
+ {
+  "id": "7694175d-5756-4725-ab34-698473aa7b72",
+  "campus_id": "C005",
+  "campus_name": "成都魅力城中心校",
+  "location": "v04小班教室门把手",
+  "content": "螺丝重新紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798601931013-rm76pd.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798601932181-pb30h7.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T11:38:53.481675+08:00",
+  "created_at": "2026-12-30T11:38:53.481675+08:00"
+ },
+ {
+  "id": "943fc70f-e68b-436d-969f-1fa7d90a350c",
+  "campus_id": "C028",
+  "campus_name": "郫都犀浦实验中心校",
+  "location": "7号教室",
+  "content": "门锁紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/repair-before/1798601969931-bm1enx.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/repair-after/1798601970877-1q4k7q.jpg"
+  ],
+  "inspector": "杨青",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T11:39:31.368913+08:00",
+  "created_at": "2026-12-30T11:39:31.368913+08:00"
+ },
+ {
+  "id": "340c0227-f617-4b31-961a-c4065c02f3d5",
+  "campus_id": "C005",
+  "campus_name": "成都魅力城中心校",
+  "location": "v05小班教室门把手",
+  "content": "螺丝紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798602154053-znfkqc.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798602155358-hdcxkg.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798602156782-k5n9af.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T11:42:37.84232+08:00",
+  "created_at": "2026-12-30T11:42:37.84232+08:00"
+ },
+ {
+  "id": "eb6f608f-eabd-4913-9b03-9ca4f9ad213b",
+  "campus_id": "C005",
+  "campus_name": "成都魅力城中心校",
+  "location": "6号教室门把手松动，锁芯松动",
+  "content": "锁芯紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798602357640-s50s9c.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798602359142-zyodv2.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T11:46:00.235483+08:00",
+  "created_at": "2026-12-30T11:46:00.235483+08:00"
+ },
+ {
+  "id": "bcbc3ae7-520e-454f-ae08-3a5cae163d25",
+  "campus_id": "C005",
+  "campus_name": "成都魅力城中心校",
+  "location": "6号顶面矿棉板",
+  "content": "调整复原",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798602424065-gqiu3o.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798602425412-gr5csl.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798602426764-vti68n.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T11:47:07.662367+08:00",
+  "created_at": "2026-12-30T11:47:07.662367+08:00"
+ },
+ {
+  "id": "9236e32a-b577-47e4-9155-b5667c4adcc4",
+  "campus_id": "C090",
+  "campus_name": "双流东立国际中心校",
+  "location": "布朗教室",
+  "content": "矿棉板恢复",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxTs3xe-6RTlgaDYcubAD8Ts/repair-before/1798603191456-giurtd.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxTs3xe-6RTlgaDYcubAD8Ts/repair-after/1798603192757-cttbqn.jpg"
+  ],
+  "inspector": "包波罗",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T11:59:54.087675+08:00",
+  "created_at": "2026-12-30T11:59:54.087675+08:00"
  }
 ]
