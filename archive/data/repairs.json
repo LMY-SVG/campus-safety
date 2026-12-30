@@ -1259,5 +1259,80 @@
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T14:43:44.647849+08:00",
   "created_at": "2026-12-30T14:43:44.647849+08:00"
+ },
+ {
+  "id": "58ee0cc7-01c8-47dd-8261-e3a9b9aebffb",
+  "campus_id": "C036",
+  "campus_name": "温江柳城中心校",
+  "location": "机房",
+  "content": "门把手重新紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798614498742-0960fu.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798614500296-n5ih6a.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T15:08:20.796041+08:00",
+  "created_at": "2026-12-30T15:08:20.796041+08:00"
+ },
+ {
+  "id": "dbd8bfcf-7ab7-4b55-ae03-a34630fb721b",
+  "campus_id": "C018",
+  "campus_name": "成都梁家巷中心校",
+  "location": "左教师休息室顶面",
+  "content": "矿棉板恢复",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/repair-before/1798615059579-9mr8bp.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/repair-after/1798615060774-1o5beh.jpg"
+  ],
+  "inspector": "吴长春",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T15:17:41.66758+08:00",
+  "created_at": "2026-12-30T15:17:41.66758+08:00"
+ },
+ {
+  "id": "c05b59f9-d70f-473c-898d-46e8948cc445",
+  "campus_id": "C003",
+  "campus_name": "成都太阳公元小学中心校",
+  "location": "前台抽屉拉手",
+  "content": "螺丝紧固",
+  "qty": 2,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798615738203-ulauh8.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798615739971-libnmn.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798615741165-oa9f4x.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798615742241-o5dhk3.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T15:29:03.198987+08:00",
+  "created_at": "2026-12-30T15:29:03.198987+08:00"
+ },
+ {
+  "id": "1b7df9a0-9766-4b3f-b490-1b88cef9729c",
+  "campus_id": "C003",
+  "campus_name": "成都太阳公元小学中心校",
+  "location": "7号教室",
+  "content": "锁芯螺丝紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798616057396-7ifoig.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798616059589-5pxv8t.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798616061060-v0bxtv.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T15:34:22.071777+08:00",
+  "created_at": "2026-12-30T15:34:22.071777+08:00"
  }
 ]
