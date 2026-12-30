@@ -895,5 +895,23 @@
   "repair_date": "2026-12-29",
   "updated_at": "2026-12-29T16:48:40.439633+08:00",
   "created_at": "2026-12-29T16:48:40.439633+08:00"
+ },
+ {
+  "id": "3d136975-bab6-4fb7-a303-1be4aad7960d",
+  "campus_id": "C037",
+  "campus_name": "温江成师中心校",
+  "location": "男卫生间",
+  "content": "灯具归位",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798598832137-2ferep.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798598833759-ceq2g3.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T10:47:17.167261+08:00",
+  "created_at": "2026-12-30T10:47:17.167261+08:00"
  }
 ]
