@@ -158,5 +158,22 @@
    "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798603308455-6qeqn7.jpg",
    "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/idle/1798603309573-1yqs5f.jpg"
   ]
+ },
+ {
+  "id": "b036e17a-e5cb-4cc0-bc7f-d058030e8780",
+  "campus_id": "C004",
+  "campus_name": "成都万年场中心校",
+  "has_item": true,
+  "item_name": "手机",
+  "model": "",
+  "qty": 2,
+  "inspector": "兰枫",
+  "inspect_date": "2026-12-30",
+  "updated_at": "2026-12-30T14:27:40.901751+08:00",
+  "created_at": "2026-12-30T14:27:40.901751+08:00",
+  "images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/idle/1798612058575-bkqj0f.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/idle/1798612059922-qo6gfb.jpg"
+  ]
  }
 ]

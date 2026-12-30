@@ -1158,5 +1158,51 @@
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T13:54:07.363214+08:00",
   "created_at": "2026-12-30T13:54:07.363214+08:00"
+ },
+ {
+  "id": "dc66320d-be15-4aa1-bfd7-dbd9ebd926b2",
+  "campus_id": "C004",
+  "campus_name": "成都万年场中心校",
+  "location": "前台",
+  "content": "拉手螺丝紧固",
+  "qty": 9,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798611742538-4gyq9f.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798611743803-p32hvh.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798611744854-ix1d2r.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798611745907-d4x5yr.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798611746983-7twcu1.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798611748205-9234ds.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798611749441-lnuo0o.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798611750624-u8gpxs.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798611751915-l0onqi.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798611753303-g2wp1d.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798611754520-gmf98o.jpg",
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798611755760-zjaal7.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T14:22:36.814012+08:00",
+  "created_at": "2026-12-30T14:22:36.814012+08:00"
+ },
+ {
+  "id": "ce5d331d-1d0a-4c7f-8574-4d684a06a82c",
+  "campus_id": "C004",
+  "campus_name": "成都万年场中心校",
+  "location": "5号教室",
+  "content": "门锁紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-before/1798612556449-efqeow.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798612557764-i35gvw.jpg"
+  ],
+  "inspector": "兰枫",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T14:35:58.541681+08:00",
+  "created_at": "2026-12-30T14:35:58.541681+08:00"
  }
 ]
