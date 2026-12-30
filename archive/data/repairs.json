@@ -1140,5 +1140,23 @@
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T11:59:54.087675+08:00",
   "created_at": "2026-12-30T11:59:54.087675+08:00"
+ },
+ {
+  "id": "4bb9cbed-4908-45d8-b359-2311a66772e5",
+  "campus_id": "C021",
+  "campus_name": "郫都望丛中心校",
+  "location": "库房",
+  "content": "门锁紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/repair-before/1798610045386-7tyoph.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxfOaAAKOflSgrtXuviL4HQk/repair-after/1798610046634-35vepz.jpg"
+  ],
+  "inspector": "杨青",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T13:54:07.363214+08:00",
+  "created_at": "2026-12-30T13:54:07.363214+08:00"
  }
 ]
