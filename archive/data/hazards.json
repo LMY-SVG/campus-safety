@@ -13477,7 +13477,7 @@
   "area": "锦江青羊区域校",
   "category": "使用隐患",
   "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
-  "description": "左10教室新建墙体与原墙体交界处裂缝",
+  "description": "左10教室新建墙体与原墙体交界处面层裂缝",
   "images": [
    "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/hazard/1798601093200-jjz1n5.jpg"
   ],
@@ -13489,7 +13489,7 @@
   "finish_date": null,
   "cost": null,
   "remark": null,
-  "updated_at": "2026-12-30T11:24:54.461731+08:00",
+  "updated_at": "2026-12-31T09:44:20.896+08:00",
   "created_at": "2026-12-30T11:24:54.461731+08:00",
   "note": ""
  },
@@ -13550,7 +13550,7 @@
   "area": "锦江青羊区域校",
   "category": "使用隐患",
   "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
-  "description": "左08教室外窗玻璃破损一块（钢化，外层破）",
+  "description": "左08教室外窗玻璃破损一块（钢化中空，外层破）",
   "images": [
    "users/wx:oPF7sxe3wZcriw7jeHaxb6vDzIQ4/hazard/1798601156183-oi32tm.jpg"
   ],
@@ -13562,7 +13562,7 @@
   "finish_date": null,
   "cost": null,
   "remark": null,
-  "updated_at": "2026-12-30T11:25:57.488524+08:00",
+  "updated_at": "2026-12-31T09:45:24.695+08:00",
   "created_at": "2026-12-30T11:25:57.488524+08:00",
   "note": ""
  },
@@ -16324,7 +16324,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798615568469-otcb3h.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16426,7 +16426,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798615790064-f6sltt.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16474,7 +16474,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798615843070-atk024.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16522,7 +16522,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798615876616-6x3tiw.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16573,7 +16573,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798615925262-yclf93.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16647,7 +16647,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798615960134-d5dlxj.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16723,7 +16723,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616091058-ytrkpb.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16747,7 +16747,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616157561-hmyurm.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16796,7 +16796,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616181587-t991ms.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16820,7 +16820,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616206550-yh4bbo.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16844,7 +16844,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616312140-yh5ub8.jpg"
   ],
   "suggestion": "无",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16868,7 +16868,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616349312-kmho0r.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16942,7 +16942,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616385682-t0l06c.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -16991,7 +16991,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616445195-fisws2.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17039,7 +17039,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616493555-a6qtkq.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17064,7 +17064,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616534342-im4wrk.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17185,7 +17185,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616748727-3v3he1.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17257,7 +17257,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616903595-14227s.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17305,7 +17305,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798616994812-bhop28.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17329,7 +17329,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617019841-pk84p1.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17379,7 +17379,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617091569-suqtmk.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17427,7 +17427,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617139283-2w7npi.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17451,7 +17451,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617168429-3ewxib.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17475,7 +17475,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617204076-9j1c49.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17499,7 +17499,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617236048-6dkl97.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17523,7 +17523,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617267513-guy5n1.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17547,7 +17547,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617301115-i1rbrt.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17571,7 +17571,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617345713-7ymg01.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17644,7 +17644,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617510327-pulspe.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17696,7 +17696,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617543582-msz9s6.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17720,7 +17720,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617589007-jtsmqc.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17795,7 +17795,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617618123-cgyy3o.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17819,7 +17819,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617646330-dy3v4n.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17867,7 +17867,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617713951-3552bx.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17915,7 +17915,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617747893-8gv200.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -17939,7 +17939,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617774080-mynf5i.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18013,7 +18013,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617812571-x1hx0e.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18037,7 +18037,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617850052-hazcrb.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18085,7 +18085,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617884171-qwzwdq.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18133,7 +18133,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617912208-kb4nhu.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18205,7 +18205,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798617983373-cihh5w.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18254,7 +18254,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618011711-2g8m1q.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18278,7 +18278,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618035809-1sw8di.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18328,7 +18328,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618067177-nr98nx.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18377,7 +18377,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618100193-jgwb7m.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18401,7 +18401,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618128942-j9kzf9.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18425,7 +18425,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618160230-ercsd7.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18476,7 +18476,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618200087-f6z7r8.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18500,7 +18500,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618225331-i9p09i.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18524,7 +18524,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618251955-599k91.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18572,7 +18572,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618306842-hcjld7.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18596,7 +18596,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/hazard/1798618330391-r8zycc.jpg"
   ],
   "suggestion": "申请总部流程处理",
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "inspect_date": "2026-12-30",
   "track_status": null,
   "report_date": null,
@@ -18653,6 +18653,399 @@
   "remark": null,
   "updated_at": "2026-12-30T16:18:26.059953+08:00",
   "created_at": "2026-12-30T16:18:26.059953+08:00",
+  "note": ""
+ },
+ {
+  "id": "f1f59342-b2dd-4de6-ab5c-d011da527aba",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "消防隐患",
+  "checkpoint": "声光手报、烟感、应急照明、疏散指示牌固定牢靠且指示灯正常工作",
+  "description": "声光手报线裸露",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798620960320-2w1sh7.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T16:56:00.917146+08:00",
+  "created_at": "2026-12-30T16:56:00.917146+08:00",
+  "note": ""
+ },
+ {
+  "id": "e85cf36a-de3d-44fe-a180-ff682195d496",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
+  "description": "1号教室墙面损坏，墙面开裂",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621004996-qk8gl9.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621049241-loz9t5.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T16:57:30.504+08:00",
+  "created_at": "2026-12-30T16:56:45.659865+08:00",
+  "note": ""
+ },
+ {
+  "id": "dc3a59e9-dc8d-4e62-b0f6-1fb5e2cdc7c1",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
+  "description": "3号教室墙面开裂",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621095127-4x5qbj.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T16:58:14.748672+08:00",
+  "created_at": "2026-12-30T16:58:14.748672+08:00",
+  "note": ""
+ },
+ {
+  "id": "71313731-4331-4944-bea5-a846a76d8d54",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "用电隐患",
+  "checkpoint": "灯具无频闪、无发热异味、无异位、无损坏、无渗水",
+  "description": "4号教室灯具开关接触不良",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621138638-2hnkgo.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T16:58:58.417844+08:00",
+  "created_at": "2026-12-30T16:58:58.417844+08:00",
+  "note": ""
+ },
+ {
+  "id": "30d9fadb-13f1-4298-9322-e43a2e620a77",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
+  "description": "5号教室墙面损坏",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621315779-ukrmii.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621317192-1kr01k.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:01:56.982794+08:00",
+  "created_at": "2026-12-30T17:01:56.982794+08:00",
+  "note": ""
+ },
+ {
+  "id": "802096bc-0f96-4e43-950e-1af43e027aaf",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "玻璃、镜子无裂纹，边角有防护",
+  "description": "5号教室门观察窗玻璃损坏",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621350219-11cgeg.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:02:30.027174+08:00",
+  "created_at": "2026-12-30T17:02:30.027174+08:00",
+  "note": ""
+ },
+ {
+  "id": "7cf6e9dd-2ea8-4d7a-85d0-33ccb4f05d10",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "门窗五金、把手、合页无松动、脱落，无尖锐突出物",
+  "description": "6号教室门压条损坏",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621484432-9y09wd.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621485729-kt7grj.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:04:45.612076+08:00",
+  "created_at": "2026-12-30T17:04:45.612076+08:00",
+  "note": ""
+ },
+ {
+  "id": "e10cc2b1-3cd9-46a1-a989-cca9c67a589b",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
+  "description": "9号教室墙面损坏，跳脚线脱落",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621568387-14n02e.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621569869-2fe7mr.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:06:09.662681+08:00",
+  "created_at": "2026-12-30T17:06:09.662681+08:00",
+  "note": ""
+ },
+ {
+  "id": "e41c3691-676c-468d-a207-95b16f424cf4",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
+  "description": "10号教室墙面损坏",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621609146-oky198.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621610614-p0eaxy.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:06:50.576775+08:00",
+  "created_at": "2026-12-30T17:06:50.576775+08:00",
+  "note": ""
+ },
+ {
+  "id": "b697ce9a-c542-4b58-9456-fa03961695f7",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
+  "description": "8号教室天花有漏水痕迹",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621759088-0e0ctt.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:09:18.91499+08:00",
+  "created_at": "2026-12-30T17:09:18.91499+08:00",
+  "note": ""
+ },
+ {
+  "id": "6f2dfc14-f4df-4f33-a7db-e0b4af7856d7",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "门窗五金、把手、合页无松动、脱落，无尖锐突出物",
+  "description": "8号教室门把手松动",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621780690-d0lfs3.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:09:40.546732+08:00",
+  "created_at": "2026-12-30T17:09:40.546732+08:00",
+  "note": ""
+ },
+ {
+  "id": "c623579e-5ae6-464a-8913-807b9c463e45",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "地面无明显起翘破损、台阶有防滑条、无绊脚点",
+  "description": "走廊地面地胶起胶",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621836523-z15060.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621838317-0q1r73.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621839840-8gtabf.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:10:39.730045+08:00",
+  "created_at": "2026-12-30T17:10:39.730045+08:00",
+  "note": ""
+ },
+ {
+  "id": "2edefd74-ec40-4562-a612-1cbddb65957a",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
+  "description": "走廊区域天花矿棉板损坏，墙面有漏水痕迹，墙面损坏",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798621999428-j366i0.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798622001075-2eqgr0.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:13:20.825312+08:00",
+  "created_at": "2026-12-30T17:13:20.825312+08:00",
+  "note": ""
+ },
+ {
+  "id": "14e5446a-1fe0-4552-ab83-84ae44cb00ad",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "卫生间小便斗、水箱、洗手台无渗水、漏水情况",
+  "description": "男卫生间小便池损坏，",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798622037476-ugsm3b.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:13:57.278467+08:00",
+  "created_at": "2026-12-30T17:13:57.278467+08:00",
+  "note": ""
+ },
+ {
+  "id": "c75a3b02-7a49-4783-82f1-507c7df45aa8",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "门窗五金、把手、合页无松动、脱落，无尖锐突出物",
+  "description": "男卫生间隔断门无门把手",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798622063347-yucmon.jpg",
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798622065020-37cmqe.jpg"
+  ],
+  "suggestion": "无",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:14:24.82399+08:00",
+  "created_at": "2026-12-30T17:14:24.82399+08:00",
+  "note": ""
+ },
+ {
+  "id": "f6c31773-3968-46ca-a2e3-016dac3d73f3",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "region": "成都三区",
+  "area": "温江崇州区域校",
+  "category": "使用隐患",
+  "checkpoint": "校区顶面、墙面无渗水、漏水情况，无开裂脱落风险",
+  "description": "一楼楼梯间墙面损坏严重",
+  "images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/hazard/1798622218978-i792x7.jpg"
+  ],
+  "suggestion": "申请总部流程处理",
+  "inspector": "邹灏琦",
+  "inspect_date": "2026-12-30",
+  "track_status": null,
+  "report_date": null,
+  "finish_date": null,
+  "cost": null,
+  "remark": null,
+  "updated_at": "2026-12-30T17:16:59.1378+08:00",
+  "created_at": "2026-12-30T17:16:59.1378+08:00",
   "note": ""
  }
 ]

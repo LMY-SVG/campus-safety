@@ -1311,7 +1311,7 @@
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798615741165-oa9f4x.jpg",
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798615742241-o5dhk3.jpg"
   ],
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T15:29:03.198987+08:00",
   "created_at": "2026-12-30T15:29:03.198987+08:00"
@@ -1330,7 +1330,7 @@
   "after_images": [
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798616061060-v0bxtv.jpg"
   ],
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T15:34:22.071777+08:00",
   "created_at": "2026-12-30T15:34:22.071777+08:00"
@@ -1348,7 +1348,7 @@
   "after_images": [
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798616268688-iaihu6.jpg"
   ],
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T15:37:49.859283+08:00",
   "created_at": "2026-12-30T15:37:49.859283+08:00"
@@ -1366,7 +1366,7 @@
   "after_images": [
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798616864677-rlxba9.jpg"
   ],
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T15:47:45.591826+08:00",
   "created_at": "2026-12-30T15:47:45.591826+08:00"
@@ -1402,7 +1402,7 @@
   "after_images": [
    "users/wx:oPF7sxZbWPKRyEFQEk69o56lDUtM/repair-after/1798617462860-zsce6s.jpg"
   ],
-  "inspector": "邹灏琦",
+  "inspector": "兰枫",
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T15:57:46.39302+08:00",
   "created_at": "2026-12-30T15:57:46.39302+08:00"
@@ -1442,5 +1442,59 @@
   "repair_date": "2026-12-30",
   "updated_at": "2026-12-30T16:03:57.787725+08:00",
   "created_at": "2026-12-30T16:03:57.787725+08:00"
+ },
+ {
+  "id": "594c8fb2-f321-4af5-9526-806747720e3f",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "location": "5号教室",
+  "content": "门把手重新紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798621272837-fj14qs.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798621274245-hh1o5n.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T17:01:14.124237+08:00",
+  "created_at": "2026-12-30T17:01:14.124237+08:00"
+ },
+ {
+  "id": "eac00079-5f2b-4d81-a8d6-ab131cc4246e",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "location": "6号教室",
+  "content": "门把手重新紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798621434295-l2y9zz.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798621435637-x7i92j.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T17:03:55.619946+08:00",
+  "created_at": "2026-12-30T17:03:55.619946+08:00"
+ },
+ {
+  "id": "13a03c7f-39bd-4fa3-8c73-423f560cff1f",
+  "campus_id": "C039",
+  "campus_name": "温江亚洲湾中心校",
+  "location": "10号教室",
+  "content": "门把手重新紧固",
+  "qty": 1,
+  "before_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-before/1798621668364-prhrvg.jpg"
+  ],
+  "after_images": [
+   "users/wx:oPF7sxVnSxrDT3DJpLtp-GtLNPok/repair-after/1798621669874-ozqml8.jpg"
+  ],
+  "inspector": "邹灏琦",
+  "repair_date": "2026-12-30",
+  "updated_at": "2026-12-30T17:07:49.789309+08:00",
+  "created_at": "2026-12-30T17:07:49.789309+08:00"
  }
 ]
